@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nevşehir Pizza Palace | Sıcak, Taze ve Hızlı</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+  <!-- Üst Menü (Header) -->
+  <header class="bg-red-700 text-white sticky top-0 z-50 shadow-md">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-xl md:text-2xl font-bold tracking-tight">🍕 Pizza Palace</h1>
+      <a href="#menu" class="bg-amber-400 hover:bg-amber-500 text-stone-900 font-semibold px-4 py-2 rounded-full text-sm transition">
+        Menüyü Gör
+      </a>
+    </div>
+  </header>
+
+  <!-- Ana Banner (Hero) -->
+  <section class="bg-stone-900 text-white py-16 px-4 text-center">
+    <div class="max-w-3xl mx-auto">
+      <span class="bg-red-600 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">Nevşehir'in En İyisi</span>
+      <h2 class="text-3xl md:text-5xl font-bold mt-4 leading-tight">Odun Ateşinde Gerçek İtalyan Lezzeti</h2>
+      <p class="text-stone-300 mt-4 text-base md:text-lg">
+        Taze hamur, bol malzeme ve sıcacık teslimat. Nevşehir merkez ve kampüs çevresine hızlı servis.
+      </p>
+      <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+        <a href="https://wa.me/905555555555?text=Merhaba,%20sipariş%20vermek%20istiyorum." target="_blank"
+           class="bg-green-500 hover:bg-green-600 text-white font-semibold px-8 py-3 rounded-full shadow-lg transition">
+          WhatsApp'tan Sipariş Ver
+        </a>
+        <a href="tel:+905555555555"
+           class="bg-white hover:bg-stone-100 text-stone-900 font-semibold px-8 py-3 rounded-full shadow-lg transition">
+          Hemen Ara
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menü Bölümü -->
+  <section id="menu" class="max-w-5xl mx-auto px-4 py-14">
+    <h3 class="text-2xl md:text-3xl font-bold text-center text-stone-900 mb-10">Popüler Pizzalarımız</h3>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Pizza 1 -->
+      <div class="bg-white rounded-2xl shadow-sm border border-stone-200 p-6 flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-start">
+            <h4 class="text-lg font-bold text-stone-900">Palace Karışık</h4>
+            <span class="bg-red-100 text-red-700 font-bold px-3 py-1 rounded-full text-sm">280 TL</span>
+          </div>
+          <p class="text-stone-600 text-sm mt-2">Özel sos, mozzarella, sucuk, salam, mantar, mısır, zeytin ve yeşil biber.</p>
+        </div>
+        <a href="https://wa.me/905555555555?text=Merhaba,%20Palace%20Karışık%20pizza%20sipariş%20vermek%20istiyorum." target="_blank"
+           class="mt-5 block text-center bg-red-600 hover:bg-red-700 text-white font-semibold py-2 rounded-xl text-sm transition">
+          Sipariş Ver
+        </a>
+      </div>
+
+      <!-- Pizza 2 -->
+      <div class="bg-white rounded-2xl shadow-sm border border-stone-200 p-6 flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-start">
+            <h4 class="text-lg font-bold text-stone-900">Margarita</h4>
+            <span class="bg-red-100 text-red-700 font-bold px-3 py-1 rounded-full text-sm">230 TL</span>
+          </div>
+          <p class="text-stone-600 text-sm mt-2">El yapımı domates sosu, bol taze mozzarella peyniri ve taze fesleğen.</p>
+        </div>
+        <a href="https://wa.me/905555555555?text=Merhaba,%20Margarita%20pizza%20sipariş%20vermek%20istiyorum." target="_blank"
+           class="mt-5 block text-center bg-red-600 hover:bg-red-700 text-white font-semibold py-2 rounded-xl text-sm transition">
+          Sipariş Ver
+        </a>
+      </div>
+
+      <!-- Pizza 3 -->
+      <div class="bg-white rounded-2xl shadow-sm border border-stone-200 p-6 flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-start">
+            <h4 class="text-lg font-bold text-stone-900">BBQ Tavuklu</h4>
+            <span class="bg-red-100 text-red-700 font-bold px-3 py-1 rounded-full text-sm">290 TL</span>
+          </div>
+          <p class="text-stone-600 text-sm mt-2">Barbekü sos, marine edilmiş tavuk parçaları, kırmızı soğan, mısır ve mozzarella.</p>
+        </div>
+        <a href="https://wa.me/905555555555?text=Merhaba,%20BBQ%20Tavuklu%20pizza%20sipariş%20vermek%20istiyorum." target="_blank"
+           class="mt-5 block text-center bg-red-600 hover:bg-red-700 text-white font-semibold py-2 rounded-xl text-sm transition">
+          Sipariş Ver
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- İletişim ve Konum -->
+  <section class="bg-stone-200 py-12 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h3 class="text-2xl font-bold text-stone-900">İletişim & Çalışma Saatleri</h3>
+      <p class="text-stone-700 mt-3">📍 <strong>Adres:</strong> Merkez Mahallesi, Örnek Caddesi No:10, Nevşehir</p>
+      <p class="text-stone-700 mt-1">⏰ <strong>Saatler:</strong> Her gün 11:00 - 23:30</p>
+      <p class="text-stone-700 mt-1">📞 <strong>Telefon:</strong> 0555 555 55 55</p>
+    </div>
+  </section>
+
+  <!-- Alt Bilgi (Footer) -->
+  <footer class="bg-stone-900 text-stone-400 text-center py-6 text-sm">
+    <p>© 2026 Nevşehir Pizza Palace. Tüm hakları saklıdır.</p>
+  </footer>
+
+</body>
+</html>
